@@ -72,4 +72,4 @@
 
 ### 📫 Let's talk
 
-Building something in sales, distribution or operations that should run on its own? Message me on [LinkedIn](https://www.linkedin.com/in/moh-ali-ai-solutions) or through [aisolutions-egypt.com](https://aisolutions-egypt.com).
+Building something in sales, distribution or operations that should run on its own? Message me on [LinkedIn](https://www.linkedin.com/in/moh-ali-ai-solutions) or through my site [aisolutions-n8n.com](https://aisolutions-n8n.com).
