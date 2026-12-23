@@ -65,10 +65,6 @@
 <p>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aisolutions22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="160"/>
 </p>
-<!--
-  Commit / streak cards left out on purpose: most commits in these repos are made by
-  Lovable's bot account, so those cards would undercount the real work.
--->
 
 ### 📫 Let's talk
 
