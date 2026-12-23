@@ -26,7 +26,7 @@
 
 ### 🛠️ What I build
 
-| | |
+| Area | What I deliver |
 |---|---|
 | **AI agents & automations** | n8n workflows, lead generation, CRM sync, WhatsApp and email follow-up |
 | **Business apps** | Arabic-first (RTL) internal tools, dashboards, CRM and task systems |
@@ -68,10 +68,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Aisolutions22&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aisolutions22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aisolutions22&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity" width="100%"/>
 </p>
 
 ### 📫 Let's talk
