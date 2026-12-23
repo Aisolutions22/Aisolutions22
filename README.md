@@ -1,4 +1,6 @@
-<h1 align="center">Mohamed Ali Hafez · Abo Malek</h1>
+<p align="center">
+  <img src="assets/header.svg" alt="Mohamed Ali Hafez · AI agents and n8n automations" width="100%"/>
+</p>
 
 <p align="center">
   <b>From pharma sales to AI automation.</b><br/>
@@ -10,6 +12,7 @@
   <a href="https://aisolutions-egypt.com"><img src="https://img.shields.io/badge/AI%20Solutions%20Egypt-Website-0A66C2?style=for-the-badge" alt="AI Solutions Egypt"/></a>
   <a href="https://aisolutions-n8n.com"><img src="https://img.shields.io/badge/Portfolio-aisolutions--n8n.com-111827?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/moh-ali-ai-solutions"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://ai-marketing-solutions.lovable.app"><img src="https://img.shields.io/badge/Live%20demo-AI%20Marketing-7C3AED?style=for-the-badge" alt="Live demo"/></a>
 </p>
 
 ---
@@ -52,7 +55,7 @@
 |---|---|---|
 | **Ai Tasks Solutions** | White-label, Arabic-first task management for teams, with roles, archiving and Google Workspace integration | [Code](https://github.com/Aisolutions22/Egypt-Tasks-Solutions) |
 | **AI Marketing Solutions** | From traditional media buying to an AI growth engine, powered by n8n automation | [Code](https://github.com/Aisolutions22/ai-marketing-solutions) · [Live](https://ai-marketing-solutions.lovable.app) |
-| **you-ai.io** | Corporate site for a Saudi AI transformation brand, SSR on Cloudflare Workers | [Code](https://github.com/Aisolutions22/you-ai.io) |
+| **you-ai.io** | Corporate site for a Saudi AI transformation brand, SSR on Cloudflare Workers | [Code](https://github.com/Aisolutions22/you-ai.io) · [Live](https://you-ai.io) |
 | **Personal portfolio** | My founder site, Lovable → GitHub → Cloudflare Workers | [Code](https://github.com/Aisolutions22/moh-ali-portfolio-) · [Live](https://aisolutions-n8n.com) |
 <!-- Optional row, only if Hegazy Group is fine being shown as a client:
 | **Hegazy Group** | B2B corporate site for an aluminum supply & distribution company | [Code](https://github.com/Aisolutions22/hegazy-group) |
@@ -60,10 +63,15 @@
 
 > Most client work lives in private repositories. Happy to walk you through it on a call.
 
-### 📊 GitHub languages
+### 📈 GitHub activity
 
-<p>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aisolutions22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="160"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Aisolutions22&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aisolutions22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aisolutions22&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity" width="100%"/>
 </p>
 
 ### 📫 Let's talk

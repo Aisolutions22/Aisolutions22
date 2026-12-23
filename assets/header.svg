@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Mohamed Ali Hafez - AI Automation and AI Agents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#1A1030"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <style>
+      .name { font: 700 40px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; }
+      .sub  { font: 400 18px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #94A3B8; }
+      .line { font: 600 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); opacity: 0; }
+      .l1 { animation: cycle 12s infinite 0s; }
+      .l2 { animation: cycle 12s infinite 4s; }
+      .l3 { animation: cycle 12s infinite 8s; }
+      @keyframes cycle {
+        0%   { opacity: 0; transform: translateY(8px); }
+        4%   { opacity: 1; transform: translateY(0); }
+        29%  { opacity: 1; transform: translateY(0); }
+        33%  { opacity: 0; transform: translateY(-8px); }
+        100% { opacity: 0; }
+      }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+      .bar { animation: grow 1.6s ease-out forwards; transform-origin: left; transform: scaleX(0); }
+      @keyframes grow { to { transform: scaleX(1); } }
+      @media (prefers-reduced-motion: reduce) {
+        .l1 { animation: none; opacity: 1; }
+        .l2, .l3 { animation: none; }
+        .dot, .bar { animation: none; transform: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect width="900" height="220" rx="18" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#38BDF8" stroke-width="1">
+    <path d="M640 30 L720 70 L800 40 L860 95" fill="none"/>
+    <path d="M700 150 L760 120 L840 160" fill="none"/>
+    <path d="M720 70 L760 120" fill="none"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle class="dot" cx="640" cy="30" r="4"/>
+    <circle class="dot" cx="720" cy="70" r="5" style="animation-delay:.4s"/>
+    <circle class="dot" cx="800" cy="40" r="4" style="animation-delay:.8s"/>
+    <circle class="dot" cx="860" cy="95" r="4" style="animation-delay:1.2s"/>
+    <circle class="dot" cx="760" cy="120" r="5" style="animation-delay:1.6s"/>
+    <circle class="dot" cx="700" cy="150" r="4" style="animation-delay:2s"/>
+    <circle class="dot" cx="840" cy="160" r="4" style="animation-delay:.6s"/>
+  </g>
+  <text x="48" y="80" class="name">Mohamed Ali Hafez</text>
+  <text x="48" y="110" class="sub">Abo Malek · Founder, AI Solutions Egypt · Cairo</text>
+  <rect class="bar" x="48" y="128" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="48" y="172" class="line l1">AI agents &amp; n8n automations for sales and operations</text>
+  <text x="48" y="172" class="line l2">From pharma sales to AI systems that sell</text>
+  <text x="48" y="172" class="line l3">Shipping business apps with Lovable, Supabase &amp; Claude</text>
+</svg>
