@@ -22,7 +22,7 @@
 - 💊 Years in **pharmaceutical sales, distribution and business development**, hands-on with SAP, ERP and CRM systems.
 - 🤖 Now founder of **AI Solutions Egypt**: AI automation and go-to-market systems for businesses in Egypt, the Gulf and the Arab world.
 - 🎓 I deliver practical AI courses for pharmaceutical companies.
-- 🏅 Lovable Expert certification: all requirements met, final review in progress.
+- 🏅 **Lovable Certified Expert** in Website builder and App builder (certified December 2026).
 - 🧭 My edge: I've sat on the sales side of the table, so I build tools around how teams really sell, not how a demo looks.
 
 ### 🛠️ What I build
