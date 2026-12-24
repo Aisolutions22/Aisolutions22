@@ -29,6 +29,7 @@
 
 | Area | What I deliver |
 |---|---|
+| **GTM strategy & sales systems** | ICP and market-entry plans, plus the CRM that runs them |
 | **AI agents & automations** | n8n workflows, lead generation, CRM sync, WhatsApp and email follow-up |
 | **Business apps** | Arabic-first (RTL) internal tools, dashboards, CRM and task systems |
 | **Websites that sell** | Fast company sites with SEO and AI-search (GEO) built in |
@@ -54,6 +55,7 @@
 
 | Project | What it is | Links |
 |---|---|---|
+| **GTM OS (case study)** | Go-to-market strategy and bilingual sales system for an Egyptian aluminum manufacturer | [Case study](https://github.com/Aisolutions22/hegazy-gtm-case-study) |
 | **Ai Tasks Solutions** | White-label, Arabic-first task management for teams, with roles, archiving and Google Workspace integration | [Code](https://github.com/Aisolutions22/Egypt-Tasks-Solutions) |
 | **AI Marketing Solutions** | From traditional media buying to an AI growth engine, powered by n8n automation | [Code](https://github.com/Aisolutions22/ai-marketing-solutions) · [Live](https://ai-marketing-solutions.lovable.app) |
 | **you-ai.io** | Corporate site for a Saudi AI transformation brand, SSR on Cloudflare Workers | [Code](https://github.com/Aisolutions22/you-ai.io) · [Live](https://you-ai.io) |
